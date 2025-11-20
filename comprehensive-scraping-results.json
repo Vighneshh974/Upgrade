@@ -1,0 +1,186 @@
+{
+  "browserInitialized": true,
+  "loksabhaMembers": [],
+  "rajyasabhaMembers": [],
+  "myGovData": [],
+  "alternativeSources": [
+    {
+      "source": "https://data.gov.in",
+      "relevantContent": [
+        {
+          "text": "Labour and Employment",
+          "tagName": "h3",
+          "href": "",
+          "className": ""
+        },
+        {
+          "text": "Labour and Employment",
+          "tagName": "a",
+          "href": "https://www.data.gov.in/sector/Labour%20and%20Employment",
+          "className": ""
+        },
+        {
+          "text": "Labour and Employment",
+          "tagName": "h3",
+          "href": "",
+          "className": ""
+        },
+        {
+          "text": "Labour and Employment",
+          "tagName": "a",
+          "href": "https://www.data.gov.in/sector/Labour%20and%20Employment",
+          "className": ""
+        },
+        {
+          "text": "Comprehensive Analysis of the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) from 01-04-2023 to 31-08-2023",
+          "tagName": "a",
+          "href": "https://artefacts.data.gov.in/comprehensive-analysis-of-the-mahatma-gandhi-national-rural-employment-guarantee-act-mgnrega-from-01-04-2023-to-31-08-2023/",
+          "className": ""
+        },
+        {
+          "text": "Open Data Champions",
+          "tagName": "a",
+          "href": "https://www.data.gov.in/open-data-champions",
+          "className": "nav-link"
+        }
+      ],
+      "totalFound": 6
+    },
+    {
+      "source": "https://prsindia.org",
+      "relevantContent": [
+        {
+          "text": "MPs & MLAs",
+          "tagName": "a",
+          "href": "https://prsindia.org/#",
+          "className": "nav-link dropdown-toggle"
+        },
+        {
+          "text": "Parliament",
+          "tagName": "a",
+          "href": "https://prsindia.org/mptrack",
+          "className": "dropdown-item"
+        },
+        {
+          "text": "Parliament",
+          "tagName": "a",
+          "href": "https://prsindia.org/#",
+          "className": "dropdown-toggle dropdown-item"
+        },
+        {
+          "text": "Parliament Diary",
+          "tagName": "a",
+          "href": "https://prsindia.org/media/media-updates/2025",
+          "className": "dropdown-item"
+        },
+        {
+          "text": "Parliament\nCommittees",
+          "tagName": "a",
+          "href": "https://prsindia.org/parliamentary-committees/agriculture",
+          "className": "dropdown-item"
+        },
+        {
+          "text": "Bills\nParliament",
+          "tagName": "a",
+          "href": "https://prsindia.org/billtrack",
+          "className": "dropdown-item"
+        },
+        {
+          "text": "Acts Parliament",
+          "tagName": "a",
+          "href": "https://prsindia.org/acts/parliament",
+          "className": "dropdown-item"
+        },
+        {
+          "text": "Parliament",
+          "tagName": "a",
+          "href": "https://prsindia.org/budgets/parliament",
+          "className": "dropdown-item"
+        },
+        {
+          "text": "LAMP",
+          "tagName": "a",
+          "href": "https://prsindia.org/lamp",
+          "className": "nav-link"
+        },
+        {
+          "text": "About the LAMP Fellowship",
+          "tagName": "a",
+          "href": "https://prsindia.org/lamp",
+          "className": "dropdown-item"
+        }
+      ],
+      "totalFound": 30
+    }
+  ],
+  "ndapFallback": [
+    {
+      "text": "Data Catalogue",
+      "href": "https://ndap.niti.gov.in/catalogue",
+      "isExternal": false
+    },
+    {
+      "text": "State-Wise Literacy RatesDecadal • Country • Last Updated on Apr 18, 2025 • 5 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/1428",
+      "isExternal": false
+    },
+    {
+      "text": "State-Wise,Month-Wise Availability and Sale of FertilisersMonthly • State • Last Updated on Jul 26, 2025 • 9 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/6011",
+      "isExternal": false
+    },
+    {
+      "text": "State-wise Area and ProductionYearly • State • Last Updated on May 26, 2025 • 6 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/6106",
+      "isExternal": false
+    },
+    {
+      "text": "Socio Economic Caste CensusYearly • State->District • Last Updated on Jul 26, 2025 • 34 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/7086",
+      "isExternal": false
+    },
+    {
+      "text": "Foreign Direct Investments (FDI) Inflows in Drugs & Pharmaceuticals ActivitiesYearly • Country • Last Updated on Nov 17, 2025 • 6 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/1015",
+      "isExternal": false
+    },
+    {
+      "text": "Active Integrators on SandboxDaily • Country • Last Updated on Nov 17, 2025 • 9 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/3151",
+      "isExternal": false
+    },
+    {
+      "text": "State-wise Installed Capacity and Gross Electricity GenerationYearly • Country • Last Updated on Nov 17, 2025 • 5 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/7571",
+      "isExternal": false
+    },
+    {
+      "text": "Exports and imports by service and economy,percentage of total worldYearly • Country • Last Updated on Nov 17, 2025 • 9 Columns • NDAP",
+      "href": "https://ndap.niti.gov.in/dataset/3345",
+      "isExternal": false
+    },
+    {
+      "text": "Accessibility Document",
+      "href": "https://ndap.niti.gov.in/info?tab=accessibility",
+      "isExternal": false
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/company/national-data-and-analytics-platform-ndap/",
+      "isExternal": true
+    }
+  ],
+  "combinedPoliticians": [],
+  "errors": [],
+  "summary": {
+    "browserInitialized": true,
+    "totalLokSabha": 0,
+    "totalRajyaSabha": 0,
+    "totalMyGov": 0,
+    "totalAlternativeSources": 2,
+    "totalNDAPFallback": 11,
+    "totalCombinedPoliticians": 0,
+    "totalErrors": 0,
+    "scrapedAt": "2025-11-18T08:14:41.908Z"
+  }
+}

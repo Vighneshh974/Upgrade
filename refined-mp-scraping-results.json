@@ -1,0 +1,815 @@
+{
+  "refinedMPData": [
+    {
+      "name": "& MLAs",
+      "constituency": "Parliament",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.755Z"
+    },
+    {
+      "name": "Parliament",
+      "constituency": "Search Your MP",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Search",
+      "constituency": "Lok Sabha",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Andaman",
+      "constituency": "Rajya Sabha",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "& Nicobar",
+      "constituency": "State",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Islands",
+      "constituency": "Andhra Pradesh",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Andhra",
+      "constituency": "Arunachal Pradesh",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Pradesh",
+      "constituency": "Assam",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Arunachal",
+      "constituency": "Bihar",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Chandigarh",
+      "constituency": "Chandigarh",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Chhattisgarh",
+      "constituency": "Chhattisgarh",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Haveli",
+      "constituency": "Dadra and Nagar Haveli",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Gujarat",
+      "constituency": "Delhi",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Haryana",
+      "constituency": "Gujarat",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Himachal",
+      "constituency": "Haryana",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Kashmir",
+      "constituency": "Himachal Pradesh",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Jharkhand",
+      "constituency": "Jammu and Kashmir",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Karnataka",
+      "constituency": "Jharkhand",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Kerala",
+      "constituency": "Karnataka",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Ladakh",
+      "constituency": "Kerala",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Lakshadweep",
+      "constituency": "Ladakh",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Madhya",
+      "constituency": "Lakshadweep",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Maharashtra",
+      "constituency": "Madhya Pradesh",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Manipur",
+      "constituency": "Maharashtra",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Meghalaya",
+      "constituency": "Manipur",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Mizoram",
+      "constituency": "Meghalaya",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Nagaland",
+      "constituency": "Mizoram",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Odisha",
+      "constituency": "Nagaland",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Puducherry",
+      "constituency": "Odisha",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Punjab",
+      "constituency": "Puducherry",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Rajasthan",
+      "constituency": "Punjab",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Sikkim",
+      "constituency": "Rajasthan",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Telangana",
+      "constituency": "Sikkim",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Tripura",
+      "constituency": "Tamil Nadu",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Uttarakhand",
+      "constituency": "Telangana",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Bengal",
+      "constituency": "Tripura",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Constituency",
+      "constituency": "Uttar Pradesh",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Narsapuram",
+      "constituency": "Uttarakhand",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Guntur",
+      "constituency": "West Bengal",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Thirupati",
+      "constituency": "Constituency",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Srikakulam",
+      "constituency": "Narsapuram",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Dibrugarh",
+      "constituency": "Guntur",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Gopalganj",
+      "constituency": "Thirupati",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Hajipur",
+      "constituency": "Srikakulam",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Begusarai",
+      "constituency": "Arunachal West",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Maharajganj",
+      "constituency": "Dibrugarh",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Ujiarpur",
+      "constituency": "Gopalganj",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Muzaffarpur",
+      "constituency": "Hajipur",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Munger",
+      "constituency": "Begusarai",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Bilaspur",
+      "constituency": "Maharajganj",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    }
+  ],
+  "alternativeMPData": [],
+  "combinedMPData": [
+    {
+      "name": "& MLAs",
+      "constituency": "Parliament",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.755Z"
+    },
+    {
+      "name": "Parliament",
+      "constituency": "Search Your MP",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Search",
+      "constituency": "Lok Sabha",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Andaman",
+      "constituency": "Rajya Sabha",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "& Nicobar",
+      "constituency": "State",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Islands",
+      "constituency": "Andhra Pradesh",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Andhra",
+      "constituency": "Arunachal Pradesh",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Pradesh",
+      "constituency": "Assam",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.756Z"
+    },
+    {
+      "name": "Arunachal",
+      "constituency": "Bihar",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Chandigarh",
+      "constituency": "Chandigarh",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Chhattisgarh",
+      "constituency": "Chhattisgarh",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Haveli",
+      "constituency": "Dadra and Nagar Haveli",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Gujarat",
+      "constituency": "Delhi",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Haryana",
+      "constituency": "Gujarat",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Himachal",
+      "constituency": "Haryana",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Kashmir",
+      "constituency": "Himachal Pradesh",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Jharkhand",
+      "constituency": "Jammu and Kashmir",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Karnataka",
+      "constituency": "Jharkhand",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Kerala",
+      "constituency": "Karnataka",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Ladakh",
+      "constituency": "Kerala",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Lakshadweep",
+      "constituency": "Ladakh",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Madhya",
+      "constituency": "Lakshadweep",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Maharashtra",
+      "constituency": "Madhya Pradesh",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Manipur",
+      "constituency": "Maharashtra",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Meghalaya",
+      "constituency": "Manipur",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Mizoram",
+      "constituency": "Meghalaya",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Nagaland",
+      "constituency": "Mizoram",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Odisha",
+      "constituency": "Nagaland",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Puducherry",
+      "constituency": "Odisha",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Punjab",
+      "constituency": "Puducherry",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Rajasthan",
+      "constituency": "Punjab",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Sikkim",
+      "constituency": "Rajasthan",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Telangana",
+      "constituency": "Sikkim",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Tripura",
+      "constituency": "Tamil Nadu",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Uttarakhand",
+      "constituency": "Telangana",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Bengal",
+      "constituency": "Tripura",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Constituency",
+      "constituency": "Uttar Pradesh",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Narsapuram",
+      "constituency": "Uttarakhand",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Guntur",
+      "constituency": "West Bengal",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Thirupati",
+      "constituency": "Constituency",
+      "party": "RJD",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Srikakulam",
+      "constituency": "Narsapuram",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Dibrugarh",
+      "constituency": "Guntur",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Gopalganj",
+      "constituency": "Thirupati",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Hajipur",
+      "constituency": "Srikakulam",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Begusarai",
+      "constituency": "Arunachal West",
+      "party": "M",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Maharajganj",
+      "constituency": "Dibrugarh",
+      "party": "BJP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Ujiarpur",
+      "constituency": "Gopalganj",
+      "party": "SS",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Muzaffarpur",
+      "constituency": "Hajipur",
+      "party": "AITC",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Munger",
+      "constituency": "Begusarai",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    },
+    {
+      "name": "Bilaspur",
+      "constituency": "Maharajganj",
+      "party": "SP",
+      "house": "Lok Sabha",
+      "source": "prsindia.org/refined",
+      "scrapedAt": "2025-11-18T10:38:12.757Z"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "totalRefinedMPData": 50,
+    "totalAlternativeMPData": 0,
+    "totalCombinedMPData": 50,
+    "totalErrors": 0,
+    "scrapedAt": "2025-11-18T10:38:25.332Z"
+  }
+}
