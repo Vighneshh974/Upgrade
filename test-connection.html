@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Connection Test</title>
+</head>
+<body>
+    <h1>Voting Platform API Test</h1>
+    <div id="results"></div>
+    
+    <script>
+        const resultsDiv = document.getElementById('results');
+        
+        async function testAPI() {
+            try {
+                // Test health endpoint
+                const healthResponse = await fetch('http://localhost:8080/health');
+                const healthData = await healthResponse.json();
+                resultsDiv.innerHTML += '<p style="color: green;">✅ Health API: ' + JSON.stringify(healthData) + '</p>';
+                
+                // Test candidates endpoint
+                const candidatesResponse = await fetch('http://localhost:8080/candidates');
+                const candidatesData = await candidatesResponse.json();
+                resultsDiv.innerHTML += '<p style="color: green;">✅ Candidates API: Found ' + candidatesData.length + ' candidates</p>';
+                
+                // Test via frontend proxy
+                const proxyResponse = await fetch('http://localhost:5174/api/candidates');
+                const proxyData = await proxyResponse.json();
+                resultsDiv.innerHTML += '<p style="color: green;">✅ Frontend Proxy: Found ' + proxyData.length + ' candidates</p>';
+                
+                resultsDiv.innerHTML += '<h2 style="color: green;">🎉 All systems working!</h2>';
+                
+            } catch (error) {
+                resultsDiv.innerHTML += '<p style="color: red;">❌ Error: ' + error.message + '</p>';
+            }
+        }
+        
+        testAPI();
+    </script>
+</body>
+</html>

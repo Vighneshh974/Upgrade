@@ -1,0 +1,105 @@
+{
+  "browserInitialized": true,
+  "mpTrackData": [
+    {
+      "name": "18th Lok Sabha",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "https://prsindia.org/files/mptrack/18-lok-sabha/profile_image/180244.jpg",
+      "profileUrl": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao",
+      "source": "prsindia.org/mptrack"
+    },
+    {
+      "name": "18th Lok Sabha",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "https://prsindia.org/files/mptrack/18-lok-sabha/profile_image/180244.jpg",
+      "profileUrl": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao",
+      "source": "prsindia.org/mptrack"
+    },
+    {
+      "name": "18th Lok Sabha",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "",
+      "profileUrl": "",
+      "source": "prsindia.org/mptrack"
+    },
+    {
+      "name": "18th Lok Sabha",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "",
+      "profileUrl": "",
+      "source": "prsindia.org/mptrack"
+    },
+    {
+      "name": "Aashtikar Patil Nagesh Bapurao",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "https://prsindia.org/files/mptrack/18-lok-sabha/profile_image/180244.jpg",
+      "profileUrl": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao",
+      "source": "prsindia.org/mptrack"
+    },
+    {
+      "name": "Aashtikar Patil Nagesh Bapurao",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "https://prsindia.org/files/mptrack/18-lok-sabha/profile_image/180244.jpg",
+      "profileUrl": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao",
+      "source": "prsindia.org/mptrack"
+    }
+  ],
+  "parliamentData": {
+    "bills": [],
+    "debates": [],
+    "committees": [],
+    "attendance": []
+  },
+  "detailedProfiles": [],
+  "combinedMPData": [
+    {
+      "name": "18th Lok Sabha",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "https://prsindia.org/files/mptrack/18-lok-sabha/profile_image/180244.jpg",
+      "profileUrl": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao",
+      "source": "prsindia.org/mptrack"
+    },
+    {
+      "name": "Aashtikar Patil Nagesh Bapurao",
+      "constituency": "",
+      "party": "",
+      "attendance": "",
+      "questions": "",
+      "imageUrl": "https://prsindia.org/files/mptrack/18-lok-sabha/profile_image/180244.jpg",
+      "profileUrl": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao",
+      "source": "prsindia.org/mptrack"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "browserInitialized": true,
+    "totalMPTrack": 6,
+    "totalBills": 0,
+    "totalDebates": 0,
+    "totalDetailedProfiles": 0,
+    "totalCombinedMPs": 2,
+    "totalErrors": 0,
+    "scrapedAt": "2025-11-18T10:37:57.315Z"
+  }
+}

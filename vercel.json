@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/mock-server.js"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/frontend/$1"
+    }
+  ],
+  "env": {
+    "VITE_API_URL": "https://your-domain.vercel.app/api"
+  }
+}

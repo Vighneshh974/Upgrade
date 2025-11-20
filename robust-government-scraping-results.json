@@ -1,0 +1,114 @@
+{
+  "dataGovResults": {
+    "sectors": [
+      {
+        "text": "SECTOR",
+        "href": "https://data.gov.in/sector",
+        "type": "sector"
+      },
+      {
+        "text": "View More",
+        "href": "https://data.gov.in/sector/",
+        "type": "sector"
+      }
+    ],
+    "datasets": [
+      {
+        "text": "Suggestions",
+        "href": "https://data.gov.in/suggested-datasets-list",
+        "type": "dataset"
+      }
+    ]
+  },
+  "prsIndiaResults": {
+    "parliamentLinks": [
+      {
+        "text": "MPs & MLAs",
+        "href": "https://prsindia.org#",
+        "type": "parliament"
+      },
+      {
+        "text": "Parliament",
+        "href": "https://prsindia.org/mptrack",
+        "type": "parliament"
+      },
+      {
+        "text": "Parliament Diary",
+        "href": "https://prsindia.org/media/media-updates/2025",
+        "type": "parliament"
+      },
+      {
+        "text": "Parliament\nCommittees",
+        "href": "https://prsindia.org/parliamentary-committees/agriculture",
+        "type": "parliament"
+      },
+      {
+        "text": "Bills\nParliament",
+        "href": "https://prsindia.org/billtrack",
+        "type": "parliament"
+      },
+      {
+        "text": "Acts Parliament",
+        "href": "https://prsindia.org/acts/parliament",
+        "type": "parliament"
+      },
+      {
+        "text": "Parliament",
+        "href": "https://prsindia.org/budgets/parliament",
+        "type": "parliament"
+      },
+      {
+        "text": "LAMP",
+        "href": "https://prsindia.org/lamp",
+        "type": "parliament"
+      },
+      {
+        "text": "Life at LAMP",
+        "href": "https://prsindia.org/lamp#block-views-prs-lamp-gallery-block",
+        "type": "parliament"
+      },
+      {
+        "text": "Bills Parliament",
+        "href": "https://prsindia.org/billtrack/field_bill_category/all",
+        "type": "parliament"
+      },
+      {
+        "text": "Acts Parliament",
+        "href": "https://prsindia.org/recent-acts",
+        "type": "parliament"
+      },
+      {
+        "text": "MPR : October 2025",
+        "href": "https://prsindia.org/policy/monthly-policy-review/october-2025",
+        "type": "parliament"
+      },
+      {
+        "text": "Parliament",
+        "href": "https://prsindia.org#parliament",
+        "type": "parliament"
+      },
+      {
+        "text": "Anti-cheating laws for competitive examinations",
+        "href": "https://prsindia.org/theprsblog/anti-cheating-laws-for-competitive-examinations",
+        "type": "parliament"
+      },
+      {
+        "text": "When Indian MPs scored a diplomatic win in 1971",
+        "href": "https://prsindia.org/articles-by-prs-team/when-indian-mps-scored-a-diplomatic-win-in-1971",
+        "type": "parliament"
+      }
+    ],
+    "mpLinks": []
+  },
+  "combinedPoliticianData": [],
+  "errors": [],
+  "summary": {
+    "totalDataGovSectors": 2,
+    "totalDataGovDatasets": 1,
+    "totalPRSParliamentLinks": 15,
+    "totalPRSMPLinks": 0,
+    "totalCombinedPoliticians": 0,
+    "totalErrors": 0,
+    "scrapedAt": "2025-11-18T08:38:33.028Z"
+  }
+}
